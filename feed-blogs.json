@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:36:06.923Z",
+  "generatedAt": "2026-11-30T19:17:25.569Z",
   "sources": [
     {
       "source": "blog",
@@ -3561,6 +3561,6 @@
     "rssSources": 92,
     "rssSourcesFetched": 3,
     "rssSourcesTotal": 92,
-    "staticPosts": 305
+    "staticPosts": 308
   }
 }
