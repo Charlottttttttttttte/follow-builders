@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:39:56.507Z",
+  "generatedAt": "2026-12-06T15:41:48.026Z",
   "sources": [
     {
       "source": "blog",
@@ -3611,9 +3611,9 @@
     "rssSources": 92,
     "rssSourcesFetched": 2,
     "rssSourcesTotal": 92,
-    "staticPosts": 312
+    "staticPosts": 313
   },
   "errors": [
-    "No items from hey.paris"
+    "No items from Works on My Machine"
   ]
 }
