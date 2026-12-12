@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:34:26.644Z",
+  "generatedAt": "2026-12-12T22:14:21.157Z",
   "sources": [
     {
       "source": "blog",
@@ -3222,6 +3222,16 @@
       "author": "",
       "description": "A library of every single UI style guide and guideline document",
       "content": "A library of every single UI style guide and guideline document"
+    },
+    {
+      "source": "blog",
+      "name": "Miguel Grinberg",
+      "title": "I Have Post-Quantum Depression",
+      "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+      "publishedAt": "Fri, 04 Dec 2026 12:07:37 GMT",
+      "author": "",
+      "description": "&lt;p&gt;The sites I go to for tech news, as well as my social media timelines are all infested with the craziest takes about encryption and cryptography. If you are to believe what people are saying it&#39;s pretty much game over for encryption and online security.&lt;/p&gt;\n&lt;p&gt;And who is in the middle of all this nonsense? Well, none other than Anthropic, who appear to have figured out how to control the narrative and make the entire industry eat out of their hand. It makes me sad to see so many people who used to be credible now posting (&lt;em&gt;vibeposting&lt;/em&gt;?) about rumors as if they were facts, and doing Anthropic&#39;s marketing work for them.&lt;/p&gt;\n&lt;p&gt;For those of you lucky enough to have missed all the noise, I will share a brief summary of what happened over the last few days. And for no reason at all I&#39;m going to plot the main events on top of the Anthropic stock price chart:&lt;/p&gt;\n&lt;p&gt;&lt;img alt=&#34;ANT stock chart&#34; src=&#34;/static/images/post-quantum-depression-ant-stock-chart.png&#34; /&gt;&lt;/p&gt;",
+      "content": "&lt;p&gt;The sites I go to for tech news, as well as my social media timelines are all infested with the craziest takes about encryption and cryptography. If you are to believe what people are saying it&#39;s pretty much game over for encryption and online security.&lt;/p&gt;\n&lt;p&gt;And who is in the middle of all this nonsense? Well, none other than Anthropic, who appear to have figured out how to control the narrative and make the entire industry eat out of their hand. It makes me sad to see so many people who used to be credible now posting (&lt;em&gt;vibeposting&lt;/em&gt;?) about rumors as if they were facts, and doing Anthropic&#39;s marketing work for them.&lt;/p&gt;\n&lt;p&gt;For those of you lucky enough to have missed all the noise, I will share a brief summary of what happened over the last few days. And for no reason at all I&#39;m going to plot the main events on top of the Anthropic stock price chart:&lt;/p&gt;\n&lt;p&gt;&lt;img alt=&#34;ANT stock chart&#34; src=&#34;/static/images/post-quantum-depression-ant-stock-chart.png&#34; /&gt;&lt;/p&gt;"
     }
   ],
   "rssSources": [
@@ -3687,10 +3697,10 @@
     }
   ],
   "stats": {
-    "blogPosts": 321,
+    "blogPosts": 322,
     "rssSources": 92,
     "rssSourcesFetched": 3,
     "rssSourcesTotal": 92,
-    "staticPosts": 319
+    "staticPosts": 321
   }
 }
