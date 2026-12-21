@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:22:28.047Z",
+  "generatedAt": "2026-12-21T15:28:29.896Z",
   "sources": [
     {
       "source": "blog",
@@ -3819,12 +3819,11 @@
   "stats": {
     "blogPosts": 334,
     "rssSources": 92,
-    "rssSourcesFetched": 1,
+    "rssSourcesFetched": 2,
     "rssSourcesTotal": 92,
-    "staticPosts": 333
+    "staticPosts": 334
   },
   "errors": [
-    "No items from Gary Marcus",
-    "No items from Skyfall"
+    "No items from Rachel by the Bay"
   ]
 }
